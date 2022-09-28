@@ -17,7 +17,6 @@ Maailma riigid - Euroopa
 - Meeskonnaga tutvumine
 - Suhtluskanalite loomine
 - Lähteülesande selgitamine
-- Omavahel ülesannete jagamine
 - Koodi kirjutamine
 
 **2.päev**
