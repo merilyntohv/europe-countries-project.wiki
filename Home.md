@@ -29,9 +29,11 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Valmis koodiosade testimine
 - Paranduste tegemine
 - Funktsioonide lisamine
+- Uue päeva issued
 
 
 **3.päev**
+
 
 ## Töövahendid:
 * **Github** 
