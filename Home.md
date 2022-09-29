@@ -25,6 +25,8 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 **2.päev**
 - Flow kaardistamine
 - Tegevuste  järjestamine
+- Koodi kirjutamine
+-
 
 
 **3.päev**
