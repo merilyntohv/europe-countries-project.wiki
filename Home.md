@@ -28,6 +28,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Koodi kirjutamine
 - Valmis koodiosade testimine
 - Paranduste tegemine
+- Funktsioonide lisamine
 
 
 **3.päev**
