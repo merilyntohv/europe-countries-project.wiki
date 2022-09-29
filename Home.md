@@ -2,6 +2,9 @@
 Maailma riigid - Euroopa
 
 ## Projekti eesmärk
+Riikide tundma õppimine läbi lippude. Mängija peab kuvatud lipu järgi ära tundma, mis riigiga on tegu ja leidma asukoha kaardil. Õige vastuse korral kõlab klikkides valitud riigi mõni tuntud lugu, mis mängib kuni järgmise õige vastuseni.
+
+Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovivad oma teadmisi proovile panna.
 
 ## Grupi liikmed:
 - Silja Kask _TA-21_
@@ -20,6 +23,8 @@ Maailma riigid - Euroopa
 - Koodi kirjutamine
 
 **2.päev**
+- Flow kaardistamine
+- Tegevuste  järjestamine
 
 
 **3.päev**
@@ -31,7 +36,27 @@ Maailma riigid - Euroopa
 
 ## Küsimused tiimiliikmetele: 
 1. Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
+- Silja Kask
+- Kätlin Maidle 
+- Kaarel Kallas 
+- Tene Tiitma 
+- Joonas Hendrik Peet 
+- Keito Kaljulaid 
+- Merilyn Tohv 
 
 2. Üks pehme oskus, mida õppisin ja endas arendasin.
-
+- Silja Kask
+- Kätlin Maidle 
+- Kaarel Kallas 
+- Tene Tiitma 
+- Joonas Hendrik Peet 
+- Keito Kaljulaid 
+- Merilyn Tohv
 3. Üks tehniline oskus, mida õppisin ja endas arendasin.
+- Silja Kask
+- Kätlin Maidle 
+- Kaarel Kallas 
+- Tene Tiitma 
+- Joonas Hendrik Peet 
+- Keito Kaljulaid 
+- Merilyn Tohv
