@@ -26,7 +26,8 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Flow kaardistamine
 - Tegevuste  järjestamine
 - Koodi kirjutamine
--
+- Valmis koodiosade testimine
+- Paranduste tegemine
 
 
 **3.päev**
