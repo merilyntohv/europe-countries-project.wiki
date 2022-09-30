@@ -10,8 +10,8 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Silja Kask _TA-21_
 - Kätlin Maidle _TA-21_
 - Kaarel Kallas _TAK-20_
-- Tene Tiitma _TA-22_
 - Joonas Hendrik Peet _TAK-20_
+- Tene Tiitma _TA-22_
 - Keito Kaljulaid _TA-22_
 - Merilyn Tohv _TA-22_
 
@@ -35,7 +35,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 **3.päev**
 - Väikeste probleemide lahendamine
 - Funktsioonide lisamine
-- 
+- Kontrollimine
 
 
 ## Töövahendid:
@@ -47,7 +47,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 
 ## Küsimused tiimiliikmetele: 
 1. Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
-- Silja Kask
+- Silja Kask - Ei
 - Kätlin Maidle 
 - Kaarel Kallas 
 - Tene Tiitma - Ei oleks soovinud, minu jaoks oli kõik paigas.
@@ -56,7 +56,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Merilyn Tohv 
 
 2. Üks pehme oskus, mida õppisin ja endas arendasin.
-- Silja Kask
+- Silja Kask - Tiimi kaasamine
 - Kätlin Maidle 
 - Kaarel Kallas 
 - Tene Tiitma - Ei karda oma ideid välja öelda ja arendasin oskust teiste välja pakutud asjade pealt edasi genereerida projektiga seotud otsuseid.
@@ -64,7 +64,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Keito Kaljulaid - Tuletasin meelde ja arendasin erinevaid grupitöö oskuseid: ühiselt ideede genereerimine ja arendamine (brainstorming), ühiselt otsuste vastu võtmine ja komporomissidele jõudmine, väikesete naljadega grupi moraali üleval hoidmine. Ideede ja plaanide samm sammuline üleskirjutamine ja lahtimõtestamine.  
 - Merilyn Tohv
 3. Üks tehniline oskus, mida õppisin ja endas arendasin.
-- Silja Kask
+- Silja Kask - Pea esimest korda JS kirjutamine ja mängu loomine. Lisaks Github.
 - Kätlin Maidle 
 - Kaarel Kallas 
 - Tene Tiitma - Githubiga suhtlemist ning koodi kirjutamist
