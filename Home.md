@@ -33,6 +33,9 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 
 
 **3.päev**
+- Väikeste probleemide lahendamine
+- Funktsioonide lisamine
+- 
 
 
 ## Töövahendid:
