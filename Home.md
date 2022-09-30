@@ -65,7 +65,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Silja Kask
 - Kätlin Maidle 
 - Kaarel Kallas 
-- Tene Tiitma - Githubiga suhtlemist ning projektide uuendamist oma arvutis.
+- Tene Tiitma - Githubiga suhtlemist ning koodi kirjutamist
 - Joonas Hendrik Peet 
 - Keito Kaljulaid 
 - Merilyn Tohv
