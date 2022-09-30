@@ -53,7 +53,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Tene Tiitma - Ei oleks soovinud, minu jaoks oli kõik paigas.
 - Joonas Hendrik Peet 
 - Keito Kaljulaid - Ei - sain oma oskustele vastavaid ülesandeid ning teisi ülesandeid täites (nt koodimine) oleks arvatavasti meeskonna tööd oluliselt aeglustanud.
-- Merilyn Tohv 
+- Merilyn Tohv - Ei
 
 2. Üks pehme oskus, mida õppisin ja endas arendasin.
 - Silja Kask - Tiimi kaasamine
@@ -62,7 +62,8 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Tene Tiitma - Ei karda oma ideid välja öelda ja arendasin oskust teiste välja pakutud asjade pealt edasi genereerida projektiga seotud otsuseid.
 - Joonas Hendrik Peet 
 - Keito Kaljulaid - Tuletasin meelde ja arendasin erinevaid grupitöö oskuseid: ühiselt ideede genereerimine ja arendamine (brainstorming), ühiselt otsuste vastu võtmine ja komporomissidele jõudmine, väikesete naljadega grupi moraali üleval hoidmine. Ideede ja plaanide samm sammuline üleskirjutamine ja lahtimõtestamine.  
-- Merilyn Tohv
+- Merilyn Tohv - Arendasin enda mõtete edastamist ja teiste mõtete kuulamist. Samuti genereerisin ideid edasi.
+
 3. Üks tehniline oskus, mida õppisin ja endas arendasin.
 - Silja Kask - Pea esimest korda JS kirjutamine ja mängu loomine. Lisaks Github.
 - Kätlin Maidle 
@@ -70,4 +71,4 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Tene Tiitma - Githubiga suhtlemist ning koodi kirjutamist
 - Joonas Hendrik Peet 
 - Keito Kaljulaid - läbi Vscode'i GitHubiga suhtlemist (branches, syncing, fetching, pulling, commiting). Slackis koodijuppide jagamine.
-- Merilyn Tohv
+- Merilyn Tohv - Õppisin GitHubiga suhtlemist.
