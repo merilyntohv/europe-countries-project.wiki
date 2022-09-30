@@ -42,6 +42,8 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 * **Github** 
 * **Visual Studio Code** 
 * **Slack** (Suhtluskanal)
+* **Mediahuman** (YouTube to MP3 konverteerija)
+* **wwww.mp3cut.net** (Helifailide töötlemine)
 
 ## Küsimused tiimiliikmetele: 
 1. Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
@@ -67,5 +69,5 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Kaarel Kallas 
 - Tene Tiitma - Githubiga suhtlemist ning koodi kirjutamist
 - Joonas Hendrik Peet 
-- Keito Kaljulaid - läbi Vscode'i GitHubiga suhtlemist (branches, syncing, fetching, pulling, commiting)
+- Keito Kaljulaid - läbi Vscode'i GitHubiga suhtlemist (branches, syncing, fetching, pulling, commiting). Slackis koodi jagamine.
 - Merilyn Tohv
