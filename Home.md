@@ -49,7 +49,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 1. Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
 - Silja Kask - Ei
 - Kätlin Maidle 
-- Kaarel Kallas 
+- Kaarel Kallas - Ei oleks tahtnud. 
 - Tene Tiitma - Ei oleks soovinud, minu jaoks oli kõik paigas.
 - Joonas Hendrik Peet 
 - Keito Kaljulaid - Ei - sain oma oskustele vastavaid ülesandeid ning teisi ülesandeid täites (nt koodimine) oleks arvatavasti meeskonna tööd oluliselt aeglustanud.
@@ -58,7 +58,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 2. Üks pehme oskus, mida õppisin ja endas arendasin.
 - Silja Kask - Tiimi kaasamine
 - Kätlin Maidle 
-- Kaarel Kallas 
+- Kaarel Kallas - Tiimitöö.
 - Tene Tiitma - Ei karda oma ideid välja öelda ja arendasin oskust teiste välja pakutud asjade pealt edasi genereerida projektiga seotud otsuseid.
 - Joonas Hendrik Peet 
 - Keito Kaljulaid - Tuletasin meelde ja arendasin erinevaid grupitöö oskuseid: ühiselt ideede genereerimine ja arendamine (brainstorming), ühiselt otsuste vastu võtmine ja komporomissidele jõudmine, väikesete naljadega grupi moraali üleval hoidmine. Ideede ja plaanide samm sammuline üleskirjutamine ja lahtimõtestamine.  
@@ -66,7 +66,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 3. Üks tehniline oskus, mida õppisin ja endas arendasin.
 - Silja Kask - Pea esimest korda JS kirjutamine ja mängu loomine. Lisaks Github.
 - Kätlin Maidle 
-- Kaarel Kallas 
+- Kaarel Kallas - Javascripti oskus.
 - Tene Tiitma - Githubiga suhtlemist ning koodi kirjutamist
 - Joonas Hendrik Peet 
 - Keito Kaljulaid - läbi Vscode'i GitHubiga suhtlemist (branches, syncing, fetching, pulling, commiting). Slackis koodijuppide jagamine.
