@@ -2,7 +2,7 @@
 Maailma riigid - Euroopa
 
 ## Projekti eesmärk
-Riikide tundma õppimine läbi lippude. Mängija peab kuvatud lipu järgi ära tundma, mis riigiga on tegu ja leidma asukoha kaardil. Õige vastuse korral kõlab klikkides valitud riigi mõni tuntud lugu, mis mängib kuni järgmise õige vastuseni.
+Riikide tundma õppimine läbi lippude. Mängija peab kuvatud lipu järgi ära tundma, mis riigiga on tegu ja leidma asukoha kaardil. Mäng on mängitav kahel viisil, kas kiiruse peale või õppe eesmärgil muusikat kuulates. Mängule lisab põnevust taustal mängiv otsitava riigiga seotud lugu. Mäng lõppeb, kui kõik riigid on ära arvatud.
 
 Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovivad oma teadmisi proovile panna.
 
@@ -48,7 +48,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Silja Kask
 - Kätlin Maidle 
 - Kaarel Kallas 
-- Tene Tiitma 
+- Tene Tiitma
 - Joonas Hendrik Peet 
 - Keito Kaljulaid 
 - Merilyn Tohv 
