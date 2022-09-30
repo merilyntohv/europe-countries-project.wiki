@@ -48,7 +48,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Silja Kask
 - Kätlin Maidle 
 - Kaarel Kallas 
-- Tene Tiitma
+- Tene Tiitma - Ei oleks soovinud, minu jaoks oli kõik paigas.
 - Joonas Hendrik Peet 
 - Keito Kaljulaid 
 - Merilyn Tohv 
@@ -57,7 +57,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Silja Kask
 - Kätlin Maidle 
 - Kaarel Kallas 
-- Tene Tiitma 
+- Tene Tiitma - Ei karda oma ideid välja öelda ja oskus teiste välja pakutud asjade pealt edasi genereerida projektiga seotud otsuseid.
 - Joonas Hendrik Peet 
 - Keito Kaljulaid 
 - Merilyn Tohv
@@ -65,7 +65,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Silja Kask
 - Kätlin Maidle 
 - Kaarel Kallas 
-- Tene Tiitma 
+- Tene Tiitma - Githubiga suhtlemist ning projektide uuendamist oma arvutis.
 - Joonas Hendrik Peet 
 - Keito Kaljulaid 
 - Merilyn Tohv
