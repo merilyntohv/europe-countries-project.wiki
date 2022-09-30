@@ -57,7 +57,7 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Silja Kask
 - Kätlin Maidle 
 - Kaarel Kallas 
-- Tene Tiitma - Ei karda oma ideid välja öelda ja oskus teiste välja pakutud asjade pealt edasi genereerida projektiga seotud otsuseid.
+- Tene Tiitma - Ei karda oma ideid välja öelda ja arendasin oskust teiste välja pakutud asjade pealt edasi genereerida projektiga seotud otsuseid.
 - Joonas Hendrik Peet 
 - Keito Kaljulaid 
 - Merilyn Tohv
