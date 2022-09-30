@@ -69,5 +69,5 @@ Mäng on sobilik nii koolidele õppevahendiks kui ka täiskasvanutele, kes soovi
 - Kaarel Kallas 
 - Tene Tiitma - Githubiga suhtlemist ning koodi kirjutamist
 - Joonas Hendrik Peet 
-- Keito Kaljulaid - läbi Vscode'i GitHubiga suhtlemist (branches, syncing, fetching, pulling, commiting). Slackis koodi jagamine.
+- Keito Kaljulaid - läbi Vscode'i GitHubiga suhtlemist (branches, syncing, fetching, pulling, commiting). Slackis koodijuppide jagamine.
 - Merilyn Tohv
